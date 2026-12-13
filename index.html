@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Projects by oklinappsupport: PinYourBite, ChordRoom and GISPrep Lab.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Projects — oklinappsupport</title>
+  <style>
+    :root { --bg:#faf7f4; --card:#fff; --ink:#211c1a; --muted:#655b56; --line:#e7ded8; --accent:#b23d2a; --on-accent:#fff; color-scheme:light dark; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#171412; --card:#211d1a; --ink:#f4eeea; --muted:#bfb3ac; --line:#3a332f; --accent:#ff9a85; --on-accent:#2b0d07; }
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+    .wrap { max-width:1040px; margin:0 auto; padding:0 20px; }
+    header { padding-top:64px; padding-bottom:32px; }
+    h1 { margin:0 0 8px; font-size:clamp(2rem,6vw,3rem); line-height:1.15; }
+    header p { margin:0; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr)); gap:20px; }
+    article { display:flex; flex-direction:column; background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; }
+    .tag { margin:0; color:var(--muted); font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; }
+    h2 { margin:6px 0 8px; font-size:1.4rem; }
+    article p.about { margin:0 0 20px; }
+    .note { margin:-8px 0 20px; color:var(--muted); font-size:.85rem; }
+    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; }
+    .links a { padding:8px 16px; border-radius:999px; border:1px solid var(--accent); color:var(--accent); text-decoration:none; font-weight:600; font-size:.95rem; }
+    .links a.main { background:var(--accent); color:var(--on-accent); }
+    .links a:hover { text-decoration:underline; }
+    a:focus-visible { outline:3px solid var(--accent); outline-offset:3px; }
+    footer { padding-top:40px; padding-bottom:48px; color:var(--muted); font-size:.9rem; }
+    footer a { color:inherit; }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <h1>Projects</h1>
+    <p>Small, focused apps by oklinappsupport.</p>
+  </header>
+  <main class="wrap grid">
+    <article>
+      <p class="tag">Android app</p>
+      <h2>PinYourBite</h2>
+      <p class="about">A private restaurant journal for Android. Save places on a map, rate your visits and let Pick help decide where to eat.</p>
+      <div class="links">
+        <a class="main" href="https://play.google.com/store/apps/details?id=com.pinyourbite">Google Play</a>
+        <a href="https://oklinappsupport.github.io/">Website</a>
+      </div>
+    </article>
+    <article>
+      <p class="tag">Web app · Open source</p>
+      <h2>ChordRoom</h2>
+      <p class="about">One link for a whole band or worship team: the setlist, chord sheets and keys, kept in sync live. No accounts, no ads, nothing to install.</p>
+      <div class="links">
+        <a class="main" href="https://github.com/oklinappsupport/chordroom">View on GitHub</a>
+      </div>
+    </article>
+    <article>
+      <p class="tag">Study app · Open source</p>
+      <h2>GISPrep Lab</h2>
+      <p class="about">A study studio for the GISP® Core Technical Knowledge Exam, with original practice questions, mock exams, flashcards and mistake review.</p>
+      <p class="note">Not affiliated with or endorsed by GISCI. GISP® is a mark of GISCI.</p>
+      <div class="links">
+        <a class="main" href="https://github.com/oklinappsupport/gisp_prep">View on GitHub</a>
+      </div>
+    </article>
+  </main>
+  <footer class="wrap"><a href="https://github.com/oklinappsupport">github.com/oklinappsupport</a></footer>
+</body>
+</html>
