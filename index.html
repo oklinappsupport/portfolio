@@ -2,86 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Projects by oklinappsupport: PinYourBite, ChordRoom and GISPrep Lab.">
-  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="refresh" content="0; url=https://oklinappsupport.github.io/">
+  <link rel="canonical" href="https://oklinappsupport.github.io/">
   <title>Projects — oklinappsupport</title>
-  <style>
-    :root { --bg:#fff8f1; --ink:#211c1a; --muted:#5f544e; color-scheme:light dark; }
-    @media (prefers-color-scheme: dark) { :root { --bg:#15121a; --ink:#f4eeea; --muted:#c3b8c4; } }
-    * { box-sizing:border-box; }
-    body { margin:0; min-height:100vh; color:var(--ink); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-      background:radial-gradient(60rem 30rem at 0% 0%,#c747322e,transparent 70%),radial-gradient(55rem 30rem at 55% 0%,#e9a23b30,transparent 70%),radial-gradient(60rem 32rem at 100% 0%,#2f8f7a30,transparent 70%),var(--bg); background-repeat:no-repeat; background-color:var(--bg); }
-    .wrap { max-width:1120px; margin:0 auto; padding:0 20px; }
-    header { padding-top:64px; padding-bottom:32px; }
-    h1 { margin:0 0 8px; font-size:clamp(2.2rem,7vw,3.6rem); line-height:1.1; letter-spacing:-.03em; }
-    header p { margin:0; color:var(--muted); font-size:1.1rem; }
-    .stripe { display:flex; gap:6px; margin-top:20px; }
-    .stripe i { width:44px; height:8px; border-radius:8px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:24px; }
-    article { display:flex; flex-direction:column; overflow:hidden; border-radius:20px; background:var(--card); color:var(--on); box-shadow:0 16px 40px -18px var(--card); }
-    .pyb { --card:#b93e2b; --on:#fff; --btn:#fff3df; --btn-ink:#8f2a1b; }
-    .chord { --card:#eca83f; --on:#1b1308; --btn:#1b1308; --btn-ink:#ffd58a; }
-    .gis { --card:#164b47; --on:#fff; --btn:#d9eab8; --btn-ink:#173b3b; }
-    .shot { display:block; width:calc(100% - 32px); height:auto; aspect-ratio:8/5; margin:16px 16px 0; border-radius:12px; box-shadow:0 8px 24px #0004; }
-    .body { display:flex; flex:1; flex-direction:column; padding:22px 24px 24px; }
-    .tag { margin:0; font-size:.78rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
-    h2 { margin:4px 0 8px; font-size:1.55rem; }
-    article p.about { margin:0 0 20px; }
-    .note { margin:-8px 0 20px; font-size:.85rem; }
-    .links { display:flex; flex-wrap:wrap; gap:10px; margin-top:auto; }
-    .links a { padding:8px 16px; border-radius:999px; border:2px solid currentColor; color:inherit; text-decoration:none; font-weight:700; font-size:.95rem; }
-    .links a.main { background:var(--btn); border-color:var(--btn); color:var(--btn-ink); }
-    .links a:hover { text-decoration:underline; }
-    a:focus-visible { outline:3px solid currentColor; outline-offset:3px; }
-    footer { padding-top:40px; padding-bottom:48px; color:var(--muted); font-size:.9rem; }
-    footer a { color:inherit; }
-  </style>
 </head>
-<body>
-  <header class="wrap">
-    <h1>Projects</h1>
-    <p>Small, focused apps by oklinappsupport.</p>
-    <div class="stripe" aria-hidden="true"><i style="background:#c74732"></i><i style="background:#e9a23b"></i><i style="background:#1f7a68"></i></div>
-  </header>
-  <main class="wrap grid">
-    <article class="pyb">
-      <img class="shot" src="img/pinyourbite.jpg" alt="PinYourBite map with a saved restaurant and its star rating" width="800" height="500">
-      <div class="body">
-        <p class="tag">Android app</p>
-        <h2>PinYourBite</h2>
-        <p class="about">A private restaurant journal for Android. Save places on a map, rate your visits and let Pick help decide where to eat.</p>
-        <div class="links">
-          <a class="main" href="https://play.google.com/store/apps/details?id=com.pinyourbite">Google Play</a>
-          <a href="https://oklinappsupport.github.io/">Website</a>
-        </div>
-      </div>
-    </article>
-    <article class="chord">
-      <img class="shot" src="img/chordroom.jpg" alt="ChordRoom setlist with chords over the lyrics" width="800" height="500">
-      <div class="body">
-        <p class="tag">Web app · Open source</p>
-        <h2>ChordRoom</h2>
-        <p class="about">One link for a whole band or worship team: the setlist, chord sheets and keys, kept in sync live. No accounts, no ads, nothing to install.</p>
-        <div class="links">
-          <a class="main" href="https://chordroom.oklin-app.workers.dev/">Website</a>
-          <a href="https://github.com/oklinappsupport/chordroom">View on GitHub</a>
-        </div>
-      </div>
-    </article>
-    <article class="gis">
-      <img class="shot" src="img/gisprep.jpg" alt="GISPrep Lab study overview" width="800" height="500">
-      <div class="body">
-        <p class="tag">Study app · Open source</p>
-        <h2>GISPrep Lab</h2>
-        <p class="about">A study studio for the GISP® Core Technical Knowledge Exam, with original practice questions, mock exams, flashcards and mistake review.</p>
-        <p class="note">Not affiliated with or endorsed by GISCI. GISP® is a mark of GISCI.</p>
-        <div class="links">
-          <a class="main" href="https://github.com/oklinappsupport/gisp_prep">View on GitHub</a>
-        </div>
-      </div>
-    </article>
-  </main>
-  <footer class="wrap"><a href="https://github.com/oklinappsupport">github.com/oklinappsupport</a></footer>
-</body>
+<body><p><a href="https://oklinappsupport.github.io/">The projects page has moved.</a></p></body>
 </html>
